@@ -1,7 +1,8 @@
 name: Quality checks
 
 # CI for the site: every pull request and every push to main or staging is checked before it
-# can go live. Two gates, both must pass:
+# can go live. Three gates, all must pass:
+#   0. Reminder Worker: 41 unit and integration tests (worker/test)
 #   1. axe-core: 0 accessibility violations on 10 pages x English/Chinese x phone/desktop
 #   2. Lighthouse CI: Accessibility and SEO score 100 on every public page (mobile profile)
 on:
@@ -27,6 +28,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Reminder Worker tests (41 tests, no network)
+        run: npm run test:worker
       - run: npx playwright install --with-deps chromium
       - name: Serve the site
         run: |

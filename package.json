@@ -1,12 +1,13 @@
 {
   "name": "christians-in-seattle-uw",
   "private": true,
-  "description": "Quality checks for cisuw.com. The site itself has no build step.",
+  "description": "Quality checks for cisuw.com and tests for its reminder Worker. The site itself has no build step.",
   "type": "module",
   "scripts": {
     "serve": "python3 -m http.server 4174 --bind 127.0.0.1",
     "test:a11y": "node --test \"tests/*.test.mjs\"",
-    "lighthouse": "lhci autorun"
+    "lighthouse": "lhci autorun",
+    "test:worker": "node --test \"worker/test/*.test.mjs\""
   },
   "devDependencies": {
     "@axe-core/playwright": "4.10.2",
