@@ -37,6 +37,7 @@
     <nav class="jump" aria-label="On this page" data-i18n-aria="v3.jumpLabel">
       <div class="shell jump-inner">
         <a href="#weekly" data-i18n="v3.jumpWeekly">Weekly</a>
+        <a href="#sunday-preview" data-i18n="v3.jumpSunday">Sunday preview</a>
         <a href="#reminders" data-i18n="v3.jumpReminders">Reminders</a>
         <a href="#weekly-calendar" data-i18n="v3.jumpCalendar">Calendar</a>
         <a href="#past" data-i18n="v3.jumpPast">Past events</a>
@@ -52,6 +53,21 @@
         </div>
         <div id="upcoming-events" class="schedule-grid" aria-live="polite"></div>
         <div class="notice" data-i18n="common.latestNotice">Meeting rooms and event details may change. Please check Instagram, Discord, or the latest event listing before attending.</div>
+      </div>
+    </section>
+    <section id="sunday-preview" class="section section-accent">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 data-i18n="v3.sundayTitle">Curious about Sunday? Listen in first</h2>
+          <p data-i18n="v3.sundayIntro">A recording of one of our Sunday gatherings, so you know what to expect before you come. Everyone is welcome.</p>
+        </div>
+        <div class="video-card">
+          <div class="video-frame" id="sunday-video" data-video-id="hTeRxsgpcRo">
+            <button type="button" class="video-play" id="sunday-play" data-i18n-aria="v3.sundayPlay" aria-label="Play the Sunday recording"><span aria-hidden="true">▶</span></button>
+          </div>
+          <p class="video-note" data-i18n="v3.sundayHeadphones">With headphones on, this recording separates the languages: Chinese in the left ear, English in the right.</p>
+          <p><a class="button button-outline" href="https://youtu.be/hTeRxsgpcRo" target="_blank" rel="noopener noreferrer" data-i18n="v3.sundayYoutube">Watch on YouTube</a> <a class="button button-outline" href="https://www.youtube.com/@ChurchoftheSeattleiteschannel" target="_blank" rel="noopener noreferrer" data-i18n="v3.sundayChannel">More recordings on our channel</a></p>
+        </div>
       </div>
     </section>
     <section id="reminders" class="section section-gold">
@@ -132,6 +148,17 @@
     new IntersectionObserver((entries) => { near = entries.some((e) => e.isIntersecting); loadCal(); }, { rootMargin: "400px 0px" }).observe(fold);
     fold.addEventListener("toggle", () => { near = true; loadCal(); });
     window.addEventListener("languagechange", loadCal);
+
+    // Sunday recording: nothing from YouTube loads until the visitor presses play.
+    document.querySelector("#sunday-play").addEventListener("click", () => {
+      const box = document.querySelector("#sunday-video");
+      const frame = document.createElement("iframe");
+      frame.src = "https://www.youtube-nocookie.com/embed/" + box.dataset.videoId + "?autoplay=1&rel=0";
+      frame.title = getLanguage() === "zh" ? "主日聚会录像" : "Sunday gathering recording";
+      frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      frame.allowFullscreen = true;
+      box.replaceChildren(frame);
+    });
 
     // Highlight the current section in the jump bar.
     const links = [...document.querySelectorAll(".jump a")];
