@@ -63,16 +63,34 @@
           <p data-i18n="v3.sundayIntro">A recording of one of our Sunday gatherings, so you know what to expect before you come. Everyone is welcome.</p>
         </div>
         <div class="video-card">
-          <div class="video-frame" id="sunday-video" data-video-id="hTeRxsgpcRo">
-            <img class="video-poster" src="images/sunday-preview.jpg" width="1280" height="720" alt="" loading="lazy">
-            <button type="button" class="video-play" id="sunday-play" data-i18n-aria="v3.sundayPlay" aria-label="Play the Sunday recording"><span aria-hidden="true">▶</span></button>
-          </div>
-          <div class="ear-callout" role="note">
-            <p class="ear-title"><span aria-hidden="true">🎧</span> <span data-i18n="v3.earTitle">Wear headphones: each ear hears a different language</span></p>
-            <div class="ear-row">
-              <p class="ear ear-l"><b aria-hidden="true">L</b><span><span class="ear-side" data-i18n="v3.earLeft">Left ear</span><strong data-i18n="v3.langZh">Chinese</strong></span></p>
-              <p class="ear ear-r"><b aria-hidden="true">R</b><span><span class="ear-side" data-i18n="v3.earRight">Right ear</span><strong data-i18n="v3.langEn">English</strong></span></p>
+          <p class="ear-title"><span aria-hidden="true">🎧</span> <span data-i18n="v3.earTitle">Wear headphones: each ear hears a different language</span></p>
+          <div class="ear-stage">
+            <figure class="ear ear-l">
+              <svg viewBox="0 0 120 150" aria-hidden="true" focusable="false">
+                <g class="ear-line">
+                  <path d="M84 140 C48 140 22 112 22 72 C22 34 44 12 70 12 C96 12 108 34 102 60 C99 76 88 84 82 98 C76 110 84 128 84 140 Z"/>
+                  <path d="M62 44 C46 44 40 62 46 76 C50 86 60 84 63 76"/>
+                  <path d="M58 104 C50 110 54 120 62 120"/>
+                </g>
+                <g class="ear-waves"><path d="M10 60 C4 70 4 82 10 92 M20 52 C10 66 10 86 20 100"/></g>
+              </svg>
+              <figcaption><strong lang="zh" data-i18n="v3.langZh">中文</strong><span data-i18n="v3.earLeft">Left ear</span></figcaption>
+            </figure>
+            <div class="video-frame" id="sunday-video" data-video-id="hTeRxsgpcRo">
+              <img class="video-poster" src="images/sunday-preview.jpg" width="1280" height="720" alt="" loading="lazy">
+              <button type="button" class="video-play" id="sunday-play" data-i18n-aria="v3.sundayPlay" aria-label="Play the Sunday recording"><span aria-hidden="true">▶</span></button>
             </div>
+            <figure class="ear ear-r">
+              <svg viewBox="0 0 120 150" aria-hidden="true" focusable="false">
+                <g class="ear-line">
+                  <path d="M36 140 C72 140 98 112 98 72 C98 34 76 12 50 12 C24 12 12 34 18 60 C21 76 32 84 38 98 C44 110 36 128 36 140 Z"/>
+                  <path d="M58 44 C74 44 80 62 74 76 C70 86 60 84 57 76"/>
+                  <path d="M62 104 C70 110 66 120 58 120"/>
+                </g>
+                <g class="ear-waves"><path d="M110 60 C116 70 116 82 110 92 M100 52 C110 66 110 86 100 100"/></g>
+              </svg>
+              <figcaption><strong lang="en" data-i18n="v3.langEn">English</strong><span data-i18n="v3.earRight">Right ear</span></figcaption>
+            </figure>
           </div>
           <div class="video-links">
             <a class="video-link" href="https://youtu.be/hTeRxsgpcRo" target="_blank" rel="noopener noreferrer"><span data-i18n="v3.sundayYoutube">Watch on YouTube</span><img class="peek" src="images/sunday-preview.jpg" width="320" height="180" alt="" loading="lazy"></a>
