@@ -188,6 +188,39 @@ export const fallOrientationEvents = [
 
 export const pastEvents = [
   {
+    id: "thanksgiving-gathering",
+    title: { en: "Thanksgiving Break: Dumplings & Game Night", zh: "感恩节假期：包饺子与桌游之夜" },
+    description: {
+      en: "UW had four days off for Thanksgiving, so we spent two evenings together — one making and eating dumplings, one playing board games.",
+      zh: "UW 感恩节放假四天，我们有两个晚上聚在一起——一晚一起包饺子、吃饺子，一晚一起玩桌游。",
+    },
+    date: "2026-11-26",
+    startTime: "",
+    endTime: "",
+    time: { en: "Two evenings", zh: "两个晚上" },
+    building: { en: "", zh: "" },
+    room: "",
+    location: { en: "", zh: "" },
+    images: [
+      {
+        src: "images/events/2026-11-thanksgiving/2152638b1bf7776dc08b3293ac7f7170.jpg",
+        alt: { en: "Friends together at the Thanksgiving gathering", zh: "感恩节假期聚会上的朋友们" },
+      },
+      {
+        src: "images/events/2026-11-thanksgiving/921a9c59f400c74b8de4f0ded78ed508.jpg",
+        alt: { en: "Preparing dumplings together in the kitchen", zh: "大家一起在厨房包饺子" },
+      },
+    ],
+    audience: { en: "Students and friends", zh: "同学与朋友" },
+    registrationRequired: null,
+    registrationUrl: "",
+    contact: { en: "", zh: "" },
+    source: "Event photos, Nov 2026",
+    public: true,
+    cancelled: false,
+    confirmed: { date: true, time: true, building: false, room: false, location: true },
+  },
+  {
     id: "bay-area-gospel-meeting-march",
     title: { en: "Bay Area Gospel Preaching Gathering", zh: "湾区三月福音聚会" },
     description: {
