@@ -1715,8 +1715,8 @@ body {
   margin-top: -28px;
 }
 .section-dark {
-  border-radius: 40px 40px 0 0;
-  margin-top: -28px;
+  border-radius: 0;
+  margin-top: 0;
   padding-bottom: 64px;
 }
 
@@ -1755,7 +1755,7 @@ input, textarea, select { border-radius: 14px; }
 .page-hero { padding-bottom: 64px; }
 
 /* Footer */
-.site-footer { border-radius: 40px 40px 0 0; margin-top: -28px; position: relative; }
+.site-footer { border-radius: 0; margin-top: 0; position: relative; }
 
 /* Church strip: calmer, centered text on mobile */
 .church-strip { align-items: center; }
@@ -1766,7 +1766,7 @@ html, body { overflow-x: clip; }
 
 @media (max-width: 640px) {
   .wk-row { grid-template-columns: 74px minmax(0, 1fr) auto; }
-  .section-white, .section-accent, .section-dark, .site-footer { border-radius: 28px 28px 0 0; margin-top: -22px; }
+  .section-white, .section-accent { border-radius: 28px 28px 0 0; margin-top: -22px; }
   .wk-row { border-radius: 24px; }
 }
 @media (prefers-reduced-motion: reduce) { .button:hover { transform: none; } }
@@ -1779,3 +1779,9 @@ html, body { overflow-x: clip; }
 .video-play span { display: grid; place-items: center; width: 84px; height: 84px; border-radius: 50%; background: rgba(255,255,255,0.18); border: 3px solid var(--white); padding-left: 6px; }
 .video-play:hover span, .video-play:focus-visible span { background: rgba(255,255,255,0.34); }
 .video-note { margin: 14px 0 6px; color: var(--ink); }
+.video-poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(0.7); }
+.video-play { z-index: 1; }
+.video-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 14px; }
+.video-link { display: flex; align-items: center; gap: 12px; padding: 8px; border-radius: var(--radius-sm); background: #fff; box-shadow: var(--soft-shadow); color: var(--evergreen); font-weight: 800; text-decoration: none; }
+.video-link img { width: 112px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; flex: none; }
+.video-link:hover, .video-link:focus-visible { box-shadow: var(--shadow); }
