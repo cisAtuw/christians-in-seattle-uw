@@ -210,6 +210,10 @@ export const pastEvents = [
         src: "images/events/2026-11-thanksgiving/921a9c59f400c74b8de4f0ded78ed508.jpg",
         alt: { en: "Preparing dumplings together in the kitchen", zh: "大家一起在厨房包饺子" },
       },
+      {
+        src: "images/events/2026-11-thanksgiving/boardgames-night.jpg",
+        alt: { en: "Board game night around the table", zh: "大家围着桌子玩桌游" },
+      },
     ],
     audience: { en: "Students and friends", zh: "同学与朋友" },
     registrationRequired: null,
