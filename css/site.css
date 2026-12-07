@@ -1796,7 +1796,7 @@ html, body { overflow-x: clip; }
 .ear:hover .ear-tip, .ear:focus-visible .ear-tip { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
 @media (prefers-reduced-motion: reduce) { .ear-tip { transition: none; } }
 /* Phones: left ear on top, video in the middle, right ear below, each ear as a compact strip. */
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   .ear-stage { grid-template-columns: 1fr; gap: 12px; }
   .ear-l { order: -1; }
   .ear-r { order: 1; }
