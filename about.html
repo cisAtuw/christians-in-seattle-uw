@@ -63,9 +63,8 @@
           <p data-i18n="v3.sundayIntro">A recording of one of our Sunday gatherings, so you know what to expect before you come. Everyone is welcome.</p>
         </div>
         <div class="video-card">
-          <p class="ear-title"><span aria-hidden="true">🎧</span> <span data-i18n="v3.earTitle">Wear headphones: each ear hears a different language</span></p>
           <div class="ear-stage">
-            <figure class="ear ear-l">
+            <figure class="ear ear-l" tabindex="0" aria-describedby="tip-l">
               <svg viewBox="0 0 120 150" aria-hidden="true" focusable="false">
                 <g class="ear-line">
                   <path d="M84 140 C48 140 22 112 22 72 C22 34 44 12 70 12 C96 12 108 34 102 60 C99 76 88 84 82 98 C76 110 84 128 84 140 Z"/>
@@ -74,13 +73,14 @@
                 </g>
                 <g class="ear-waves"><path d="M10 60 C4 70 4 82 10 92 M20 52 C10 66 10 86 20 100"/></g>
               </svg>
+              <span class="ear-tip" role="tooltip" id="tip-l" data-i18n="v3.earTipL">Wear headphones: your left ear hears Chinese</span>
               <figcaption><strong lang="zh" data-i18n="v3.langZh">中文</strong><span data-i18n="v3.earLeft">Left ear</span></figcaption>
             </figure>
             <div class="video-frame" id="sunday-video" data-video-id="hTeRxsgpcRo">
               <img class="video-poster" src="images/sunday-preview.jpg" width="1280" height="720" alt="" loading="lazy">
               <button type="button" class="video-play" id="sunday-play" data-i18n-aria="v3.sundayPlay" aria-label="Play the Sunday recording"><span aria-hidden="true">▶</span></button>
             </div>
-            <figure class="ear ear-r">
+            <figure class="ear ear-r" tabindex="0" aria-describedby="tip-r">
               <svg viewBox="0 0 120 150" aria-hidden="true" focusable="false">
                 <g class="ear-line">
                   <path d="M36 140 C72 140 98 112 98 72 C98 34 76 12 50 12 C24 12 12 34 18 60 C21 76 32 84 38 98 C44 110 36 128 36 140 Z"/>
@@ -89,6 +89,7 @@
                 </g>
                 <g class="ear-waves"><path d="M110 60 C116 70 116 82 110 92 M100 52 C110 66 110 86 100 100"/></g>
               </svg>
+              <span class="ear-tip" role="tooltip" id="tip-r" data-i18n="v3.earTipR">Wear headphones: your right ear hears English</span>
               <figcaption><strong lang="en" data-i18n="v3.langEn">English</strong><span data-i18n="v3.earRight">Right ear</span></figcaption>
             </figure>
           </div>
