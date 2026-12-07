@@ -56,7 +56,39 @@
         <div class="notice" data-i18n="common.latestNotice">Meeting rooms and event details may change. Please check Instagram, Discord, or the latest event listing before attending.</div>
       </div>
     </section>
+    <section id="sunday-preview" class="section section-accent">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 data-i18n="v3.sundayTitle">Curious about Sunday? Listen in first</h2>
+          <p data-i18n="v3.sundayIntro">A recording of one of our Sunday gatherings, so you know what to expect before you come. Everyone is welcome.</p>
+        </div>
+        <div class="video-card">
+          <div class="video-frame" id="sunday-video" data-video-id="hTeRxsgpcRo">
+            <img class="video-poster" src="images/sunday-preview.jpg" width="1280" height="720" alt="" loading="lazy">
+            <button type="button" class="video-play" id="sunday-play" data-i18n-aria="v3.sundayPlay" aria-label="Play the Sunday recording"><span aria-hidden="true">▶</span></button>
+          </div>
+          <p class="video-note" data-i18n="v3.sundayHeadphones">With headphones on, this recording separates the languages: Chinese in the left ear, English in the right.</p>
+          <div class="video-links">
+            <a class="video-link" href="https://youtu.be/hTeRxsgpcRo" target="_blank" rel="noopener noreferrer"><img src="images/sunday-preview.jpg" width="160" height="90" alt="" loading="lazy"><span data-i18n="v3.sundayYoutube">Watch on YouTube</span></a>
+            <a class="video-link" href="https://www.youtube.com/@ChurchoftheSeattleiteschannel" target="_blank" rel="noopener noreferrer"><img src="images/sunday-preview.jpg" width="160" height="90" alt="" loading="lazy"><span data-i18n="v3.sundayChannel">More recordings on our channel</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
   <div id="site-footer"></div>
+  <script type="module">
+    import { getLanguage } from "./js/i18n.js";
+    // Sunday recording: nothing from YouTube loads until the visitor presses play.
+    document.querySelector("#sunday-play").addEventListener("click", () => {
+      const box = document.querySelector("#sunday-video");
+      const frame = document.createElement("iframe");
+      frame.src = "https://www.youtube-nocookie.com/embed/" + box.dataset.videoId + "?autoplay=1&rel=0";
+      frame.title = getLanguage() === "zh" ? "主日聚会录像" : "Sunday gathering recording";
+      frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      frame.allowFullscreen = true;
+      box.replaceChildren(frame);
+    });
+  </script>
 </body>
 </html>
