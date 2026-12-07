@@ -16,7 +16,7 @@ export const extra = {
     sundayTitle: "Curious about Sunday? Listen in first",
     sundayIntro: "A recording of one of our Sunday gatherings, so you know what to expect before you come. Everyone is welcome.",
     sundayPlay: "Play the Sunday recording",
-    earTitle: "Wear headphones: each ear hears a different language", earLeft: "Left ear", earRight: "Right ear", langZh: "Chinese", langEn: "English",
+    earTitle: "Wear headphones: each ear hears a different language", earLeft: "Left ear", earRight: "Right ear", langZh: "中文", langEn: "English",
     sundayYoutube: "Watch on YouTube",
     sundayChannel: "More recordings on our channel"
   } },
