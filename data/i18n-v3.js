@@ -16,7 +16,7 @@ export const extra = {
     sundayTitle: "Curious about Sunday? Listen in first",
     sundayIntro: "A recording of one of our Sunday gatherings, so you know what to expect before you come. Everyone is welcome.",
     sundayPlay: "Play the Sunday recording",
-    earTitle: "Wear headphones: each ear hears a different language", earLeft: "Left ear", earRight: "Right ear", langZh: "中文", langEn: "English",
+    earTipL: "Wear headphones: your left ear hears Chinese", earTipR: "Wear headphones: your right ear hears English", earLeft: "Left ear", earRight: "Right ear", langZh: "中文", langEn: "English",
     sundayYoutube: "Watch on YouTube",
     sundayChannel: "More recordings on our channel"
   } },
@@ -36,7 +36,7 @@ export const extra = {
     sundayTitle: "对主日有兴趣？先来试听",
     sundayIntro: "这是我们一次主日聚会的录像，来之前先了解一下大概的样子。所有人都欢迎。",
     sundayPlay: "播放主日录像",
-    earTitle: "请戴耳机：左右耳听到不同语言", earLeft: "左耳", earRight: "右耳", langZh: "中文", langEn: "English",
+    earTipL: "请戴耳机：左耳听到中文", earTipR: "请戴耳机：右耳听到英文", earLeft: "左耳", earRight: "右耳", langZh: "中文", langEn: "English",
     sundayYoutube: "在 YouTube 上观看",
     sundayChannel: "频道里有更多录像"
   } }
