@@ -2,7 +2,7 @@
 // - Pages, scripts and data: network first, so updates show up right away; falls back to cache, then to offline.html.
 // - Images: cache first.
 // - Push and badge handlers are ready for a future notification server.
-const CACHE = "cisuw-v4";
+const CACHE = "cisuw-v5";
 const META = "cisuw-meta";
 const PRECACHE = [
   "offline.html", "index.html", "events.html", "bible-study.html", "about.html", "contact.html",
